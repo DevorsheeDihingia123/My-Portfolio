@@ -1,0 +1,78 @@
+body {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: "Arial", sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 5px;
+}
+
+/* Back Button */
+.back-btn {
+    text-decoration: none;
+    color: #666;
+    font-size: 1rem;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    color: #c0c0c0; /* Silver hover */
+}
+
+/* Titles */
+.page-title {
+    font-size: 3rem;
+    letter-spacing: 5px;
+    margin-top: 50px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #c0c0c0;
+    margin-bottom: 50px;
+}
+
+/* Track List Container */
+.track-list {
+    max-width: 600px;
+    margin: 0 auto; /* Centers the list */
+    text-align: left;
+}
+
+/* Individual Track Card */
+.track {
+    background-color: #111; /* Slightly lighter black */
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.track:hover {
+    border-color: #c0c0c0; /* Silver glow */
+}
+
+.track h3 {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.track p {
+    margin: 5px 0 15px 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Audio Player Width */
+audio {
+    width: 100%;
+    filter: invert(1); /* Makes the white player look dark/silver */
+}

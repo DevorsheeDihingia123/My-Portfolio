@@ -1,0 +1,73 @@
+body {
+    background-color: #000000; /* Deep Black */
+    color: #ffffff; /* White Text */
+    font-family: "Arial", sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column; /* <--- THIS FIXES IT (Stacks items) */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    font-size: 4rem; /* Huge Text */
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+}
+
+p {
+    font-size: 1.5rem;
+    color: #c0c0c0; /* Silver Gray Accent */
+    margin-top: 10px;
+}
+
+.cursor {
+    color: #c0c0c0;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.work-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 50px;
+}
+
+.card {
+    border: 1px solid #333; /* Dark gray border */
+    padding: 20px;
+    width: 200px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #c0c0c0; /* Silver glow on hover */
+    transform: translateY(-5px); /* Moves up Slightly */
+}
+
+.card h2 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #666;
+}
